@@ -1,6 +1,6 @@
 import { FadeIn } from '../ui/FadeIn';
 import { Magnet } from '../ui/Magnet';
-import { ContactButton } from '../ui/ContactButton';
+
 import { cn } from '../../utils/utils';
 
 export const Hero = () => {
@@ -61,10 +61,7 @@ export const Hero = () => {
             a full stack developer & cloud specialist driven by crafting striking projects
           </p>
         </FadeIn>
-        
-        <FadeIn delay={0.5} y={20}>
-          <ContactButton />
-        </FadeIn>
+
       </div>
 
     </section>

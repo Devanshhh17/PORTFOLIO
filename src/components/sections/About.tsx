@@ -1,6 +1,5 @@
 import { FadeIn } from '../ui/FadeIn';
 import { AnimatedText } from '../ui/AnimatedText';
-import { ContactButton } from '../ui/ContactButton';
 
 
 export const About = () => {
@@ -72,9 +71,6 @@ export const About = () => {
             className="text-[#D7E2EA] font-medium leading-relaxed max-w-[650px] text-[clamp(1rem,1.8vw,1.35rem)] text-center"
           />
 
-          <div className="mt-16 sm:mt-20 md:mt-24">
-            <ContactButton />
-          </div>
         </div>
       </div>
     </section>

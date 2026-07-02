@@ -1,0 +1,1 @@
+export const Certificates = () => { return <section id="certificates" className="min-h-screen py-20 flex items-center justify-center"><h1 className="text-4xl text-white">Certificates</h1></section>; };

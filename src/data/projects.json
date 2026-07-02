@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Quantum | AI Development Platform",
+    "description": "A comprehensive cloud platform for training and deploying machine learning models at scale. Built with a focus on developer experience and high-performance execution.",
+    "techStack": ["Next.js", "TypeScript", "Python", "FastAPI", "PostgreSQL", "Docker"],
+    "keyFeatures": [
+      "Distributed model training using containerized environments",
+      "Real-time metrics dashboard and performance analytics",
+      "Automated API generation for deployed models",
+      "Role-based access control and team workspaces"
+    ],
+    "challengesSolved": "Overcame significant latency issues in real-time metric streaming by implementing WebSockets and Redis caching, reducing average response time by 400%.",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2070",
+    "links": {
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "caseStudy": "#"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Aura | E-Commerce Storefront",
+    "description": "A headless e-commerce solution providing lightning-fast shopping experiences. Designed for high conversion rates with seamless checkout flows and personalized recommendations.",
+    "techStack": ["React", "Node.js", "Express", "MongoDB", "Stripe API", "Redis"],
+    "keyFeatures": [
+      "Sub-second page loads leveraging Next.js static site generation",
+      "Algorithmic product recommendation engine",
+      "Fully integrated multi-currency payment gateway",
+      "Advanced inventory management dashboard"
+    ],
+    "challengesSolved": "Implemented complex state management for the shopping cart across multiple browser tabs and sessions without relying heavily on the server, utilizing synchronized local storage.",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=2015",
+    "links": {
+      "github": "https://github.com",
+      "live": "https://example.com",
+      "caseStudy": "#"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Nexus | DevOps Pipeline Monitor",
+    "description": "An open-source visualization tool for CI/CD pipelines. It aggregates logs, deployment statuses, and infrastructure health into a single unified dashboard.",
+    "techStack": ["Vue.js", "Go", "GraphQL", "InfluxDB", "Kubernetes"],
+    "keyFeatures": [
+      "Interactive dependency graphs for deployment stages",
+      "Customizable alert thresholds via Slack/Email integrations",
+      "Historical deployment success/failure trend analysis",
+      "Zero-config setup for standard GitHub Actions workflows"
+    ],
+    "challengesSolved": "Designed a custom query engine to efficiently parse and filter millions of log lines in real-time, preventing browser memory leaks during high-volume events.",
+    "image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&q=80&w=2076",
+    "links": {
+      "github": "https://github.com",
+      "live": "https://example.com"
+    }
+  }
+]

@@ -67,7 +67,7 @@ export const About = () => {
 
         <div className="mt-10 sm:mt-14 md:mt-16 flex flex-col items-center">
           <AnimatedText 
-            text="I am a Computer Science student specializing in Cloud Computing at SRM Institute of Science and Technology. As a full-stack developer, I focus on building AI-integrated web applications, scalable backends, and responsive UIs. I truly enjoy working on projects that aim to stand out and present their best image. Let's build something incredible together!"
+            text="I am a Computer Science student at SRM Institute of Science and Technology. As a full-stack developer, I focus on building AI-integrated web applications, scalable backends, and responsive UIs. I truly enjoy working on projects that aim to stand out and present their best image. Let's build something incredible together!"
             className="text-[#D7E2EA] font-medium leading-relaxed max-w-[650px] text-[clamp(1rem,1.8vw,1.35rem)] text-center"
           />
 

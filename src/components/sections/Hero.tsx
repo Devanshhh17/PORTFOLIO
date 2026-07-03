@@ -58,7 +58,7 @@ export const Hero = () => {
       <div className="flex justify-between items-end pb-7 sm:pb-8 md:pb-10 z-20 max-w-7xl mx-auto w-full mt-auto">
         <FadeIn delay={0.35} y={20}>
           <p className="text-[#D7E2EA] font-light uppercase tracking-wide leading-snug text-[clamp(0.75rem,1.4vw,1.5rem)] max-w-[160px] sm:max-w-[220px] md:max-w-[280px]">
-            a full stack developer & cloud specialist driven by crafting striking projects
+            a full stack developer driven by crafting striking projects
           </p>
         </FadeIn>
 
